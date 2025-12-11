@@ -13,8 +13,7 @@ import Navbar from "@/app/_components/landing/Navbar";
 export default function SellerPage() {
   const [auctions, setAuctions] = useState<Auction[]>([]);
   const [history, setHistory] = useState<History[]>([]);
-  const [loading, setLoading] = useState(true);
-
+  
   useEffect(() => {
     async function load() {
       const openAuctions: Auction[] = await getOpenAuctions();
@@ -22,12 +21,11 @@ export default function SellerPage() {
 
       setAuctions(openAuctions);
       setHistory(historyData);
-      setLoading(false);
     }
     load();
   }, []);
 
-  if (loading) return <div>Loading...</div>;
+
 
   return (
     <div>

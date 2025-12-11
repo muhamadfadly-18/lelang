@@ -1,6 +1,11 @@
 "use client";
 
+import { useState } from "react";
+
 export default function Hero() {
+  const [value, setValue] = useState("");
+  const [komoditas, setKomoditas] = useState("Semua Komoditas");
+
   return (
     <section className="hero">
       <div>
@@ -16,12 +21,17 @@ export default function Hero() {
             <i className="fas fa-search"></i>
             <input
               type="text"
-              defaultValue="" 
-              placeholder="Cari lelang berdasarkan nama, ID, atau komoditas..."
+              value={value}
+              onChange={(e) => setValue(e.target.value)}
+              placeholder="Cari lelang..."
             />
           </div>
 
-          <select className="hero-select" defaultValue="Semua Komoditas">
+          <select
+            className="hero-select"
+            value={komoditas}
+            onChange={(e) => setKomoditas(e.target.value)}
+          >
             <option>Semua Komoditas</option>
             <option>Gula</option>
             <option>Arang</option>

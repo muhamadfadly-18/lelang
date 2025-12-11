@@ -4,7 +4,7 @@ import "../public/css/auth.css";
 import "../public/css/main.css";
 import "../public/css/buyer.css";
 import "../public/css/seller.css";
-
+import LoadingWrapper from "@/app/_components/loading/LoadingWrapper";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
     <html lang="en">
       <head>
@@ -37,7 +37,7 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {children}
+        <LoadingWrapper>{children}</LoadingWrapper>
       </body>
     </html>
   );
