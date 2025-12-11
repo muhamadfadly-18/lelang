@@ -1,0 +1,854 @@
+/* RESET DASAR UNTUK HILANGKAN JARAK DI ATAS */
+html,
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* RESET UMUM */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --primary-color: #114b8a;
+    --secondary-color: #3498db;
+    --success-color: #2ecc71;
+    --warning-color: #f1c40f;
+    --danger-color: #e74c3c;
+    --light-bg: #f5f6fa;
+    --muted-text: #7f8c8d;
+    --radius-xl: 18px;
+}
+
+body {
+    background-color: var(--light-bg);
+    min-height: 100vh;
+    color: #2c3e50;
+}
+
+.btn-detail {
+    color: white;
+    background-color: var(--primary-color);
+    border-radius: 10px;
+    padding: 0.2rem 0.5rem;
+    font-size: 0.85rem;
+}
+
+a {
+    text-decoration: none !important;
+}
+
+/* ==================================================== */
+/* ===================== NAVBAR ======================= */
+/* ==================================================== */
+
+.navbar-main {
+    width: 100%;
+    background: #ffffff;
+    padding: 0.9rem 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+
+    /* Fix: Mentok kiri, kanan, atas */
+    position: sticky;
+    top: 0;
+    left: 0;
+    right: 0;
+
+    z-index: 999;
+}
+
+.nav-main-left {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.nav-main-logo-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 9px;
+    background: var(--primary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+
+.nav-main-logo-text {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--primary-color);
+}
+
+.nav-main-menu {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    font-size: 0.9rem;
+    text-decoration: none !important;
+    /* ⬅ HILANGKAN UNDERLINE */
+    color: inherit;
+    /* biar warnanya ikut default */
+}
+
+.nav-main-menu a {
+    color: #4b5563;
+    padding-bottom: 0.2rem;
+    border-bottom: 2px solid transparent;
+}
+
+
+.nav-main-menu a:hover,
+.nav-main-menu a.active {
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.nav-main-actions {
+    display: flex;
+    gap: 0.6rem;
+    align-items: center;
+}
+
+.user-pill {
+    padding: 0.35rem 0.8rem;
+    border-radius: 999px;
+    background: #f3f4f6;
+    font-size: 0.8rem;
+    color: #374151;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    text-decoration: none !important;
+    /* ⬅ HILANGKAN UNDERLINE */
+    color: inherit;
+    /* biar warnanya ikut default */
+}
+
+.user-pill i {
+    font-size: 0.9rem;
+}
+
+.btn-sm {
+    padding: 0.45rem 0.9rem;
+    border-radius: 999px;
+    border: 1px solid #d1d5db;
+    background: #fff;
+    font-size: 0.8rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    text-decoration: none !important;
+    /* ⬅ HILANGKAN UNDERLINE */
+    color: inherit;
+    /* biar warnanya ikut default */
+
+}
+
+.btn-sm i {
+    font-size: 0.8rem;
+}
+
+.btn-sm:hover {
+    background: #f8fafc;
+
+}
+
+/* ==================================================== */
+/* ===================== CONTENT ====================== */
+/* ==================================================== */
+
+.page-wrap {
+    max-width: 1280px;
+    margin: 1.8rem auto 2.5rem;
+    padding: 0 1.5rem;
+}
+
+/* HERO */
+.hero {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(260px, 2fr);
+    gap: 1.8rem;
+    margin-bottom: 1.8rem;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+/* Left side content */
+.hero-title {
+    font-size: 1.9rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 0.4rem;
+    margin-top: -30px;
+}
+
+.hero-sub {
+    font-size: 0.92rem;
+    color: var(--muted-text);
+    margin-bottom: 0.9rem;
+}
+
+/* Search */
+.hero-search-wrap {
+    display: flex;
+    gap: 0.7rem;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+
+.hero-input {
+    flex: 1;
+    min-width: 0;
+    padding: 0.10rem 0.9rem;
+    border-radius: 999px;
+    border: 1px solid #e5e7eb;
+    display: flex;
+    align-items: center;
+    background: #fff;
+    gap: 0.5rem;
+}
+
+.hero-select {
+    width: 180px;
+    /* ⬅ Ukuran select tetap */
+    padding: 0.65rem 0.9rem;
+    border-radius: 999px;
+    border: 1px solid #e5e7eb;
+    font-size: 0.85rem;
+    background: #fff;
+    outline: none;
+}
+
+.hero-input i {
+    color: var(--primary-color);
+    font-size: 0.9rem;
+}
+
+.hero-input input {
+    border: none;
+    /* outline: none; */
+    flex: 1;
+    font-size: 0.85rem;
+}
+
+/* .hero-select {
+    padding: 0.55rem 0.85rem;
+    border-radius: 999px;
+    border: 1px solid #e5e7eb;
+    font-size: 0.8rem;
+    background: #fff;
+    outline: none;
+} */
+
+/* Note */
+.hero-note {
+    font-size: 0.75rem;
+    color: var(--muted-text);
+    margin-top: 10px;
+    margin-bottom: -30px;
+}
+
+/* =========================
+   RIGHT IMAGE (Hero illustration)
+========================= */
+
+.hero-img {
+    width: 100%;
+    border-radius: 14px;
+    object-fit: cover;
+}
+
+/* ==================================================== */
+/* ===================== AUCTION ====================== */
+/* ==================================================== */
+
+.auctions-container {
+    background: #fff;
+    border-radius: var(--radius-xl);
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    margin-top: 0.3rem;
+    overflow: hidden;
+}
+
+.auctions-header {
+    padding: 1.1rem 1.4rem 0.6rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.auctions-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.auctions-sub {
+    font-size: 0.75rem;
+    color: var(--muted-text);
+}
+
+/* Slider Controls */
+.slider-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    padding: 0 1.4rem 1.1rem;
+}
+
+.slider-btn {
+    width: 30px;
+    height: 30px;
+    border-radius: 999px;
+    border: 1px solid #d1d5db;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.slider-btn:hover {
+    background: #f3f4f6;
+}
+
+.slider-dots {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.slider-dots .dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 999px;
+    background: #d1d5db;
+}
+
+.slider-dots .dot.active {
+    width: 18px;
+    background: var(--primary-color);
+}
+
+/* Grid */
+.auctions-grid {
+    padding: 0.9rem 1.4rem 0.4rem;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+/* =================== Auction Card =================== */
+
+.auction-card {
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    display: flex;
+    flex-direction: column;
+    transition: 0.25s ease;
+    cursor: pointer;
+}
+
+.auction-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.1);
+}
+
+.auction-image-wrap {
+    position: relative;
+    width: 100%;
+    height: 130px;
+    overflow: hidden;
+}
+
+.auction-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.auction-status-pill {
+    position: absolute;
+    top: 9px;
+    left: 9px;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.68rem;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.98);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.2rem;
+    color: var(--success-color);
+}
+
+.status-active-pill {
+    border-left: 3px solid var(--success-color);
+    color: var(--success-color);
+    text-decoration: none !important;
+    /* ⬅ HILANGKAN UNDERLINE */
+    /* color: inherit; */
+    /* biar warnanya ikut default */
+}
+
+.status-ended-pill {
+    border-left: 3px solid var(--danger-color);
+    color: var(--danger-color);
+}
+
+.auction-body {
+    padding: 0.75rem 0.9rem 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    flex: 1;
+}
+
+.auction-id {
+    font-size: 0.72rem;
+    color: var(--muted-text);
+}
+
+.auction-title {
+    font-size: 0.94rem;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.auction-category {
+    font-size: 0.75rem;
+    color: var(--secondary-color);
+    display: flex;
+    gap: 0.3rem;
+    align-items: center;
+}
+
+.auction-dates {
+    display: flex;
+    gap: 0.6rem;
+    align-items: center;
+    font-size: 0.78rem;
+    color: var(--muted-text);
+    flex-wrap: wrap;
+}
+
+.auction-dates .date-icon {
+    color: var(--primary-color);
+    font-size: 0.95rem;
+    min-width: 18px;
+}
+
+.auction-dates .date-group {
+    display: flex;
+    gap: 0.6rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.auction-dates .date-pair {
+    display: flex;
+    gap: 0.45rem;
+    align-items: baseline;
+}
+
+.auction-dates .date-label {
+    font-weight: 600;
+    color: #263238;
+}
+
+.auction-dates .date-value {
+    color: var(--muted-text);
+}
+
+.auction-dates .date-sep {
+    color: var(--muted-text);
+    margin: 0 6px;
+}
+
+.auction-description {
+    font-size: 0.76rem;
+    color: var(--muted-text);
+    margin-top: 0.1rem;
+}
+
+.auction-footer {
+    padding: 0.6rem 0.9rem 0.7rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #f3f4f6;
+    gap: 0.4rem;
+}
+
+.auction-meta {
+    display: flex;
+    gap: 0.3rem;
+    flex-wrap: wrap;
+    font-size: 0.7rem;
+}
+
+.chip {
+    padding: 0.18rem 0.45rem;
+    border-radius: 999px;
+    background: #f3f4ff;
+    color: #111827;
+    display: inline-flex;
+    gap: 0.25rem;
+    align-items: center;
+}
+
+.chip i {
+    font-size: 0.6rem;
+}
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    /* top:0; right:0; bottom:0; left:0 */
+    background: rgba(0, 0, 0, 0.4);
+    /* gelap semi transparan */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    /* lebih tinggi dari navbar */
+    padding: 1rem;
+}
+
+.modal-overlay:target {
+    display: flex;
+}
+
+.modal {
+    background: #fff;
+    border-radius: 16px;
+    max-width: 480px;
+    width: 100%;
+    padding: 1.3rem 1.3rem 1rem;
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.25);
+    position: relative;
+}
+
+.modal-close {
+    position: absolute;
+    top: 7px;
+    right: 9px;
+    width: 24px;
+    height: 24px;
+    border-radius: 999px;
+    background: #f3f4f6;
+    color: #6b7280;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 0.2rem;
+}
+
+.modal-sub {
+    font-size: 0.78rem;
+    color: var(--muted-text);
+    margin-bottom: 0.15rem;
+}
+
+.modal-divider {
+    margin: 0.45rem 0 0.4rem;
+    border: none;
+    border-top: 1px solid #f3f4f6;
+}
+
+.modal-row {
+    font-size: 0.8rem;
+    margin-bottom: 0.18rem;
+}
+
+.modal-row .label {
+    font-weight: 600;
+    color: var(--primary-color);
+    display: inline-block;
+    min-width: 115px;
+}
+details.join {
+    margin-top: 0.45rem;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    background: #f7f9fc;
+    padding: 0.55rem 0.6rem 0.65rem;
+}
+
+summary.join-btn {
+    list-style: none;
+    cursor: pointer;
+    display: inline-flex;
+    gap: 0.3rem;
+    align-items: center;
+    border-radius: 999px;
+    background: var(--primary-color);
+    color: #fff;
+    padding: 0.4rem 0.9rem;
+    font-size: 0.78rem;
+}
+
+summary::-webkit-details-marker {
+    display: none;
+}
+
+.join .labels .when-open {
+    display: none;
+}
+
+details.join[open] .labels .when-open {
+    display: inline;
+}
+
+details.join[open] .labels .when-closed {
+    display: none;
+}
+
+.join .form {
+    margin-top: 0.45rem;
+}
+
+.join .form .form-group {
+    margin-bottom: 0.4rem;
+}
+
+.join .form label {
+    font-size: 0.74rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    display: block;
+    margin-bottom: 0.15rem;
+}
+
+.join .form input,
+.join .form textarea {
+    width: 100%;
+    padding: 0.4rem 0.45rem;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    font-size: 0.76rem;
+    outline: none;
+}
+
+.join .form textarea {
+    min-height: 55px;
+    resize: vertical;
+}
+
+.join .submit {
+    margin-top: 0.3rem;
+    padding: 0.36rem 0.8rem;
+    border-radius: 999px;
+    border: none;
+    background: var(--success-color);
+    color: #fff;
+    font-size: 0.75rem;
+    display: inline-flex;
+    gap: 0.25rem;
+    align-items: center;
+}
+
+.join .submit:hover {
+    background: #27ae60;
+}
+
+/* ==================================================== */
+/* ==================== RESPONSIVE ===================== */
+/* ==================================================== */
+
+/* 1280px ↓ (Laptop Wide) */
+@media (max-width:1280px) {
+    .page-wrap {
+        padding: 0 1rem;
+    }
+}
+
+/* 1024px ↓ (Tablet Landscape) */
+@media (max-width:1024px) {
+
+    /* Auction grid dari 4 → 2 */
+    .auctions-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* Hero jadi 1 kolom */
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: left;
+    }
+
+    .hero-img {
+        max-width: 380px;
+        margin: 0 auto;
+    }
+}
+
+/* 900px ↓ (Tablet Portrait) */
+@media (max-width:900px) {
+
+    .nav-main-menu {
+        gap: 1rem;
+        font-size: 0.9rem;
+    }
+
+    /* Search tetap sejajar, tapi lebih kecil */
+    .hero-input {
+        padding: 0.6rem 0.8rem;
+    }
+
+    .hero-select {
+        width: 150px;
+    }
+}
+
+/* 768px ↓ (iPad / Small Tablet) */
+@media (max-width:768px) {
+
+    /* Navbar mulai wrap */
+    .navbar-main {
+        flex-wrap: wrap;
+        padding: 0.8rem 1.2rem;
+        gap: 0.6rem;
+    }
+
+    .nav-main-left {
+        width: 100%;
+        /* justify-content: space-between; */
+    }
+
+    .nav-main-menu {
+        width: 100%;
+        /* justify-content: center; */
+        margin-top: 0.4rem;
+        gap: 1.2rem;
+    }
+
+    /* Hero layout */
+    .hero-title {
+        font-size: 1.6rem;
+        margin-top: -2rem;
+    }
+
+    .hero-sub {
+        font-size: 0.9rem;
+    }
+
+    /* Search turun ke dua baris */
+    .hero-search-wrap {
+        flex-direction: column;
+        /* ⬅ berubah jadi vertikal */
+        align-items: stretch;
+        /* ⬅ biar full width */
+    }
+
+    .hero-input {
+        width: 100%;
+    }
+
+    .hero-select {
+        width: 50%;
+
+    }
+}
+
+/* 640px ↓ (HP Lebar) */
+@media (max-width:640px) {
+
+    /* Nav */
+    .nav-main-menu {
+        font-size: 0.85rem;
+    }
+
+    /* Auction grid 2 → 1 */
+    .auctions-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .auctions-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    /* Slider btn mengecil */
+    .slider-btn {
+        width: 26px;
+        height: 26px;
+        font-size: 0.7rem;
+    }
+}
+
+/* 480px ↓ (HP Kecil) */
+@media (max-width:480px) {
+
+    .navbar-main {
+        padding: 0.7rem 1rem;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .hero-sub {
+        font-size: 0.85rem;
+    }
+
+    .hero-select,
+    .hero-input {
+        font-size: 0.8rem;
+        padding: 0.55rem 0.8rem;
+    }
+
+    /* Card auction mengecil */
+    .auction-image-wrap {
+        height: 120px;
+    }
+
+    .auction-title {
+        font-size: 0.9rem;
+    }
+}
+
+/* 380px ↓ (HP Mini / Old Android) */
+@media (max-width:380px) {
+
+    .navbar-main {
+        padding: 0.6rem;
+    }
+
+    .hero-title {
+        font-size: 1.2rem;
+    }
+
+    .hero-input,
+    .hero-select {
+        font-size: 0.78rem;
+    }
+
+    /* Chip mengecil */
+    .chip {
+        font-size: 0.65rem;
+        padding: 0.15rem 0.35rem;
+    }
+}
